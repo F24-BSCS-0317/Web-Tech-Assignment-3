@@ -1,9 +1,9 @@
 import { ChevronRight } from "lucide-react";
-import Sidebar from "./Sidebar.jsx";
-import Contacts from "./Contacts.jsx";
-import Records from "./Records.jsx";
-import { Todo, Chat, Authentication, Widgets } from "./Pages.jsx";
-import useStored from "./useStored.js";
+import Sidebar from "./components/Sidebar.jsx";
+import Contacts from "./pages/Contacts.jsx";
+import Records from "./components/Records.jsx";
+import { Todo, Chat, Authentication, Widgets } from "./pages/Pages.jsx";
+import useStored from "./hooks/useStored.js";
 
 const table = (name, fields, seed) => <Records key={name} name={name} fields={fields} seed={seed} />;
 
