@@ -1,5 +1,5 @@
 import { useState } from "react";
-import useStored from "./useStored.js";
+import useStored from "../hooks/useStored.js";
 
 // Searchable table with add, edit and delete. Fields are column names.
 export default function Records({ name, fields, seed }) {
