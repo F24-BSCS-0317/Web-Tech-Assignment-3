@@ -1,5 +1,5 @@
 import { useState } from "react";
-import useStored from "./useStored.js";
+import useStored from "../hooks/useStored.js";
 
 export function Todo() {
   const [tasks, setTasks] = useStored("todo", [{ id: 1, text: "Submit assignment", done: false }]);
