@@ -1,7 +1,7 @@
 import { useState } from "react";
-import ContactCard from "./ContactCard.jsx";
-import seed from "./data.js";
-import useStored from "./useStored.js";
+import ContactCard from "../components/ContactCard.jsx";
+import seed from "../data/data.js";
+import useStored from "../hooks/useStored.js";
 
 const empty = { name: "", city: "", phone: "" };
 
